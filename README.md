@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>나와 닮은 화학 원소는?</title>
+<title>내 친구와 닮은 화학 원소는?</title>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
     :root {
@@ -270,7 +270,7 @@
 <div id="landing">
     <div class="hero">
         <div class="hero-eyebrow">⚗️ Chemistry × Personality Test</div>
-        <h1 class="hero-title">나와 닮은<br>화학 원소는?</h1>
+        <h1 class="hero-title">내 친구와 닮은<br>화학 원소는?</h1>
         <p class="hero-sub">60개의 질문으로<br>당신의 성격과 닮은 원소를 찾아드려요</p>
         <div class="elements-float">
             <div class="el-bubble b1"><span class="el-sym">Ne</span><span class="el-name">네온</span></div>
@@ -337,7 +337,7 @@
     <div class="container" id="quiz-container">
         <div class="quiz-header">
             <div class="badge">⚗️ Chemistry × Personality</div>
-            <h1>나와 닮은 화학 원소는?</h1>
+            <h1>내 친구와 닮은 화학 원소는?</h1>
             <p>솔직하게 답할수록 더 정확해요</p>
         </div>
         <div class="progress-wrap">
@@ -535,6 +535,11 @@ function showResult() {
                 ${barHtml('판단 J','인식 P',jp.r1,jp.r2)}
             </div>
             <button class="restart-btn" onclick="location.reload()">↺ 다시 테스트하기</button>
+        </div>`;
+}
+</script>
+</body>
+</html>
         </div>`;
 }
 </script>
